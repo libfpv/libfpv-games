@@ -1,4 +1,4 @@
-This is a single place of listing all the games supported by libfpv, officially or not.
+This is the single place of listing all the games supported by libfpv, officially or not.
 
 ## Official Integrations
 
