@@ -1,0 +1,41 @@
+name: Build GAMES.md
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Build
+        run: python3 scripts/build.py dist/GAMES.md
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: GAMES.md
+          path: dist/GAMES.md
+
+      - name: Publish to the "latest" release
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git tag -f latest
+          git push -f origin latest
+          if ! gh release view latest >/dev/null 2>&1; then
+            gh release create latest --title "GAMES.md" --latest \
+              --notes "Auto-generated list of games supported by libfpv. Rebuilt on every push to main."
+          fi
+          gh release upload latest dist/GAMES.md assets/community.json --clobber
