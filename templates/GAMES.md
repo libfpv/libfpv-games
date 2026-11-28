@@ -1,5 +1,3 @@
-# Games Supported by libfpv
-
 This is a single place of listing all the games supported by libfpv, officially or not.
 
 ## Official Integrations
