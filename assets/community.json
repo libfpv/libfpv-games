@@ -17,17 +17,6 @@
     ]
   },
   {
-    "game": "Cyberpunk 2077",
-    "download": [],
-    "source": [
-      { "name": "GitHub", "url": "https://github.com/bwcon/cp2077-fpv" }
-    ],
-    "media": [],
-    "authors": [
-      { "name": "bwcon", "url": "https://github.com/bwcon" }
-    ]
-  },
-  {
     "game": "The Stanley Parable",
     "download": [],
     "source": [],
@@ -71,6 +60,17 @@
     "media": [],
     "authors": [
       { "name": "cfultz", "url": "https://github.com/cfultz" }
+    ]
+  },
+  {
+    "game": "Cyberpunk 2077",
+    "download": [],
+    "source": [
+      { "name": "GitHub", "url": "https://github.com/bwcon/cp2077-fpv" }
+    ],
+    "media": [],
+    "authors": [
+      { "name": "bwcon", "url": "https://github.com/bwcon" }
     ]
   }
 ]
