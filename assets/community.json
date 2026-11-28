@@ -17,6 +17,19 @@
     ]
   },
   {
+    "game": "Skyrim",
+    "download": [],
+    "source": [
+      { "name": "GitHub", "url": "https://github.com/h3xh3xh3x/Skyrim-fpv" }
+    ],
+    "media": [
+      { "name": "Reddit", "url": "https://www.reddit.com/r/fpv/comments/1y4irju/fpv_drone_in_skyrim/" }
+    ],
+    "authors": [
+      { "name": "h3xh3xh3x", "url": "https://github.com/h3xh3xh3x" }
+    ]
+  },
+  {
     "game": "The Stanley Parable",
     "download": [],
     "source": [],
@@ -36,19 +49,6 @@
     ],
     "authors": [
       { "name": "BlempBuritto", "url": "https://www.reddit.com/user/BlempBuritto/" }
-    ]
-  },
-  {
-    "game": "Skyrim",
-    "download": [],
-    "source": [
-      { "name": "GitHub", "url": "https://github.com/h3xh3xh3x/Skyrim-fpv" }
-    ],
-    "media": [
-      { "name": "Reddit", "url": "https://www.reddit.com/r/fpv/comments/1y4irju/fpv_drone_in_skyrim/" }
-    ],
-    "authors": [
-      { "name": "h3xh3xh3x", "url": "https://github.com/h3xh3xh3x" }
     ]
   },
   {
