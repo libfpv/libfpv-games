@@ -6,7 +6,7 @@ Here goes the list of official libfpv integrations, "official" means they're sup
 
 | Game | Mod Download | Source Code | Media Post |
 | ---- | ------------ | ----------- | ---------- |
-| Super Mario 64 | - | [GitHub](https://github.com/hammerill/sm64ex-fpv) | [Reddit](https://www.reddit.com/r/fpv/s/sNoVSLZfVJ), [X](https://x.com/jurlycat/status/2113858235912630778), [Unmanned Tech](https://blog.unmanned.tech/what-if-your-next-flying-spot-was-mario-64/) |
+| Super Mario 64 | - | [GitHub](https://github.com/hammerill/sm64ex-fpv) | [Reddit](https://www.reddit.com/r/fpv/s/sNoVSLZfVJ), [Unmanned Tech](https://blog.unmanned.tech/what-if-your-next-flying-spot-was-mario-64/), [X (jurlycat)](https://x.com/jurlycat/status/2113858235912630778) |
 | GTA IV | [libfpv.com](https://libfpv.com/games/gtaiv), [GitHub](https://github.com/hammerill/gtaiv-fpv/releases/latest) | [GitHub](https://github.com/hammerill/gtaiv-fpv) | [Reddit](https://www.reddit.com/r/fpv/s/pjsZue4QAH), [YouTube (ItsJackFPV)](https://www.youtube.com/watch?v=BNvkuLsNn9w) |
 | GTA San Andreas | [libfpv.com](https://libfpv.com/games/gtasa), [GitHub](https://github.com/hammerill/gtasa-fpv/releases/latest), [Nexus Mods](https://www.nexusmods.com/gtasanandreas/mods/3189) | [GitHub](https://github.com/hammerill/gtasa-fpv) | [Reddit](https://www.reddit.com/r/fpv/s/erhvicsPao), [YouTube](https://www.youtube.com/watch?v=tsXKFhD8TOw), [Instagram (ItsJackFPV)](https://www.instagram.com/reel/DfMl_hzOv-5/) |
 | GTA Vice City (macOS) | [libfpv.com](https://libfpv.com/games/revc), [GitHub](https://github.com/hammerill/reVC-mac-fpv/releases/latest) | [GitHub](https://github.com/hammerill/reVC-mac-fpv) | [Reddit](https://www.reddit.com/r/fpv/s/GecDyFhgyt) |
