@@ -84,5 +84,18 @@
     "authors": [
       { "name": "bwcon", "url": "https://github.com/bwcon" }
     ]
+  },
+  {
+    "game": "Larp (unofficial GTA 6 PC port)",
+    "download": [
+      { "name": "GitHub", "url": "https://github.com/Printathan/LarpFPV/releases/latest" }
+    ],
+    "source": [
+      { "name": "GitHub", "url": "https://github.com/Printathan/LarpFPV" }
+    ],
+    "media": [],
+    "authors": [
+      { "name": "Printathan", "url": "https://github.com/Printathan" }
+    ]
   }
 ]
