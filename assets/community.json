@@ -97,5 +97,18 @@
     "authors": [
       { "name": "Printathan", "url": "https://github.com/Printathan" }
     ]
+  },
+  {
+    "game": "Larp #2",
+    "download": [
+      { "name": "GitHub", "url": "https://github.com/noclipfpv/noclip-fpv-drone/releases/latest" }
+    ],
+    "source": [
+      { "name": "GitHub", "url": "https://github.com/noclipfpv/noclip-fpv-drone" }
+    ],
+    "media": [],
+    "authors": [
+      { "name": "noclipfpv", "url": "https://github.com/noclipfpv" }
+    ]
   }
 ]
