@@ -12,7 +12,7 @@ Here goes the list of official libfpv integrations, "official" means they're sup
 | GTA Vice City (macOS) | [libfpv.com](https://libfpv.com/games/revc), [GitHub](https://github.com/hammerill/reVC-mac-fpv/releases/latest) | [GitHub](https://github.com/hammerill/reVC-mac-fpv) | [Reddit](https://www.reddit.com/r/fpv/s/GecDyFhgyt) |
 | Portal 2 | [libfpv.com](https://libfpv.com/games/portal2), [GitHub](https://github.com/hammerill/portal-2-fpv/releases/latest) | [GitHub](https://github.com/hammerill/portal-2-fpv) | [Reddit](https://www.reddit.com/r/fpv/s/nxa62Yk6pv) |
 | Red Dead Redemption 2 | [libfpv.com](https://libfpv.com/games/rdr2) | [Gitea](https://git.hammerill.com/libfpv/rdr2-fpv) | [Reddit](https://www.reddit.com/r/fpv/s/a79Mejyrxh) |
-| GTA 6 (future) | - | [GitHub](https://github.com/libfpv/gta6-fpv) | - |
+| GTA 6 (future) | - | [GitHub](https://github.com/libfpv/vice-city-fpv) | - |
 
 ## Community Integrations
 
