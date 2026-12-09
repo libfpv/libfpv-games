@@ -30,6 +30,22 @@
     ]
   },
   {
+    "game": "Larp (unofficial GTA 6 PC port)",
+    "download": [
+      { "name": "GitHub", "url": "https://github.com/noclipfpv/noclip-fpv-drone/releases/latest" }
+    ],
+    "source": [
+      { "name": "GitHub", "url": "https://github.com/noclipfpv/noclip-fpv-drone" }
+    ],
+    "media": [
+      { "name": "Reddit", "url": "https://www.reddit.com/r/fpv/s/3CCbTAgdHb" },
+      { "name": "YouTube", "url": "https://www.youtube.com/watch?v=fy7JIq20mr8" }
+    ],
+    "authors": [
+      { "name": "noclipfpv", "url": "https://github.com/noclipfpv" }
+    ]
+  },
+  {
     "game": "The Stanley Parable",
     "download": [],
     "source": [],
@@ -86,7 +102,7 @@
     ]
   },
   {
-    "game": "Larp (unofficial GTA 6 PC port)",
+    "game": "Larp #2",
     "download": [
       { "name": "GitHub", "url": "https://github.com/Printathan/LarpFPV/releases/latest" }
     ],
@@ -96,19 +112,6 @@
     "media": [],
     "authors": [
       { "name": "Printathan", "url": "https://github.com/Printathan" }
-    ]
-  },
-  {
-    "game": "Larp #2",
-    "download": [
-      { "name": "GitHub", "url": "https://github.com/noclipfpv/noclip-fpv-drone/releases/latest" }
-    ],
-    "source": [
-      { "name": "GitHub", "url": "https://github.com/noclipfpv/noclip-fpv-drone" }
-    ],
-    "media": [],
-    "authors": [
-      { "name": "noclipfpv", "url": "https://github.com/noclipfpv" }
     ]
   }
 ]
