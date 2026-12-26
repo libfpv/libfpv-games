@@ -1,5 +1,5 @@
 # libfpv-games
-All the games supported by libfpv. Both official and community [libfpv](https://github.com/hammerill/libfpv) mods.
+All the games supported by [libfpv](https://github.com/hammerill/libfpv). Both official and community libfpv mods.
 
 ## How it works
 
