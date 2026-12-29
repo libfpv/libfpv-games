@@ -157,5 +157,20 @@
     "authors": [
       { "name": "internetisgone", "url": "https://github.com/internetisgone" }
     ]
+  },
+  {
+    "game": "ELDEN RING",
+    "download": [
+      { "name": "GitHub", "url": "https://github.com/ecmjohnson/elden-ring-fpv/releases" }
+    ],
+    "source": [
+      { "name": "GitHub", "url": "https://github.com/ecmjohnson/elden-ring-fpv" }
+    ],
+    "media": [
+      { "name": "YouTube", "url": "https://youtu.be/fwjGaXh5b5g" }
+    ],
+    "authors": [
+      { "name": "ecmjohnson", "url": "https://github.com/ecmjohnson" }
+    ]
   }
 ]
